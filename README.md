@@ -1,5 +1,7 @@
 # Resume Heatmap
 
+> **Moved.** This project now lives in [kalebtkim/internships](https://github.com/kalebtkim/internships/tree/main/packages/resume-heatmap) under `packages/resume-heatmap`, with its history. This repository is archived.
+
 Lays a heatmap over your resume showing where recruiters look: red where they look longest, blue where they
 glance, no colour where at least 4 in 5 skip. Pick how long they look, or play one simulated recruiter's scan in real time.
 
